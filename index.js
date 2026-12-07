@@ -453,7 +453,6 @@ module.exports = {
         "font-language-override",
         "font-palette",
         "font-smoothing",
-        "osx-font-smoothing",
         "src",
         "unicode-range",
         "font-display",
